@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<!-- saved from url=(0116)file:///C:/Users/ADmin/Downloads/%EC%98%A4%ED%81%AC%EB%A0%88%EC%98%A4%20%ED%94%BD%ED%88%B0%20%EC%A0%84%EB%9E%B5.html -->
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>OCREO 픽툰(Pic-toon) 전략 리포트</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e67e22;
+            --bg: #f8f9fa;
+            --white: #ffffff;
+            --border: #e9ecef;
+        }
+        body {
+            font-family: 'Pretendard', -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .report-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            padding: 50px;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+        .header h1 { font-size: 30px; color: var(--primary); margin: 0; letter-spacing: -1px; }
+        .header p { color: #7f8c8d; font-size: 18px; margin-top: 10px; }
+
+        h2 { 
+            font-size: 22px; 
+            color: var(--primary); 
+            display: flex; 
+            align-items: center; 
+            margin-top: 40px;
+        }
+        h2::before {
+            content: '';
+            width: 5px;
+            height: 22px;
+            background: var(--accent);
+            margin-right: 12px;
+            border-radius: 3px;
+        }
+
+        .info-card {
+            background: #fdfaf6;
+            border: 1px solid #f3e5d8;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        .highlight { color: var(--accent); font-weight: bold; }
+
+        .process-container {
+            display: flex;
+            justify-content: space-between;
+            margin: 30px 0;
+            counter-reset: step;
+        }
+        .process-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 0 10px;
+        }
+        .process-step::before {
+            counter-increment: step;
+            content: counter(step);
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 10px;
+            font-weight: bold;
+        }
+        .process-step:not(:last-child)::after {
+            content: '→';
+            position: absolute;
+            top: 10px;
+            right: -10px;
+            color: #ccc;
+        }
+        .step-label { font-size: 14px; font-weight: bold; color: var(--primary); }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th { background: #f1f3f5; padding: 12px; border: 1px solid var(--border); font-size: 15px; }
+        td { padding: 15px; border: 1px solid var(--border); font-size: 15px; }
+        .center { text-align: center; }
+
+        .reward-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .reward-item {
+            background: #fff;
+            border: 1px solid var(--border);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: flex-start;
+        }
+        .reward-icon { font-size: 20px; margin-right: 12px; }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #adb5bd;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="report-wrapper">
+    <div class="header">
+        <h1>오크레오(OCREO) 픽툰(Pic-toon) 사업 기획안</h1>
+        <p>신규 유료 콘텐츠 모델 및 플랫폼 가치 제고 전략</p>
+    </div>
+
+    <h2>1. 픽툰(Pic-toon)의 정의 및 도입 이익</h2>
+    <div class="info-card">
+        <strong>개념:</strong> 일러스트레이터의 원화에 글작가의 서사를 결합한 <span class="highlight">1분 내외의 '시네마틱 숏폼 그림책'</span>입니다. 미세한 움직임과 사운드를 더해 디지털 환경에 최적화된 새로운 예술 소비 방식을 제안합니다.
+    </div>
+    <table>
+        <tbody><tr>
+            <th>구분</th>
+            <th>기대 효과 (Benefit)</th>
+        </tr>
+        <tr>
+            <td class="center"><strong>수익성</strong></td>
+            <td>콘텐츠 단건 결제 시스템 및 <strong>플랫폼 수수료(8~10%)</strong>를 통한 신규 Cash Flow 확보</td>
+        </tr>
+        <tr>
+            <td class="center"><strong>데이터</strong></td>
+            <td>유저의 분기점 선택 패턴 및 취향을 분석하여 <strong>정교한 개인화 마케팅</strong> 자산화</td>
+        </tr>
+        <tr>
+            <td class="center"><strong>지속성</strong></td>
+            <td>전시 비시즌에도 유저 유입을 유도하여 <strong>플랫폼 리텐션(재방문)</strong> 극대화</td>
+        </tr>
+    </tbody></table>
+
+    <h2>2. 이용 프로세스 (User Experience Flow)</h2>
+    <div class="process-container">
+        <div class="process-step">
+            <span class="step-label">무료 탐색</span>
+            <p style="font-size: 12px;">1~2화 무료 공개로<br>작화 및 서사 몰입 유도</p>
+        </div>
+        <div class="process-step">
+            <span class="step-label">선택과 전환</span>
+            <p style="font-size: 12px;">A/B 분기점에서<br><strong>소액 결제</strong> 발생</p>
+        </div>
+        <div class="process-step">
+            <span class="step-label">서사 완독</span>
+            <p style="font-size: 12px;">글작가가 설계한<br>최종 엔딩 도달</p>
+        </div>
+        <div class="process-step">
+            <span class="step-label">리워드 획득</span>
+            <p style="font-size: 12px;">완독 보상 지급 및<br>타 콘텐츠 경험 유도</p>
+        </div>
+    </div>
+
+    <h2>3. 수익 모델 및 리워드(Reward) 체계</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>항목</th>
+                <th>세부 내용</th>
+                <th>전략적 의도</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="center"><strong>과금 방식</strong></td>
+                <td>편당 <span class="highlight">가격 미정</span> (소액 정책)</td>
+                <td>유료 결제에 대한 <strong>심리적 진입장벽 최소화</strong></td>
+            </tr>
+            <tr>
+                <td class="center"><strong>수수료</strong></td>
+                <td>작가 90~92% : <strong>플랫폼 8~10%</strong></td>
+                <td>합리적 배분으로 우수 스타 작가 및 IP 영입 경쟁력 확보</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="reward-grid">
+        <div class="reward-item">
+            <div class="reward-icon">🎫</div>
+            <div>
+                <strong>무료 회차 이용권</strong>
+                <p style="font-size: 13px; margin: 5px 0;">타 작가의 작품을 추가 경험하게 하여 플랫폼 내 선순환 유도</p>
+            </div>
+        </div>
+        <div class="reward-item">
+            <div class="reward-icon">📱</div>
+            <div>
+                <strong>디지털 한정 기프트</strong>
+                <p style="font-size: 13px; margin: 5px 0;">완독자 전용 배경화면 등 디지털 소장 가치 부여</p>
+            </div>
+        </div>
+        <div class="reward-item">
+            <div class="reward-icon">🏅</div>
+            <div>
+                <strong>현장 인증 리워드</strong>
+                <p style="font-size: 13px; margin: 5px 0;">행사 부스 방문 시 픽툰 완독 인증 고객 대상 전용 굿즈 증정</p>
+            </div>
+        </div>
+        <div class="reward-item">
+            <div class="reward-icon">🔗</div>
+            <div>
+                <strong>O2O 연계 혜택</strong>
+                <p style="font-size: 13px; margin: 5px 0;">온라인 활동 데이터를 오프라인 행사 혜택(우선입장 등)과 연결</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 OCREO Platform Strategy Workshop | Confidential
+    </div>
+</div>
+
+
+</body></html>
